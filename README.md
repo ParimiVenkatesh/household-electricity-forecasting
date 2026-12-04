@@ -44,3 +44,8 @@ Python 3 with pandas, numpy, matplotlib, statsmodels, xgboost, torch and chronos
 ## Author
 
 Venkatesh Parimi – MSc Data Science, University of Hertfordshire
+## Run as a script
+pip install -r requirements.txt
+python pipeline.py          # full run with SARIMA grid search
+python pipeline.py --fast   # skips the grid search, uses SARIMA(6,0,5)(1,1,1,24)
+Results are saved in outputs/
